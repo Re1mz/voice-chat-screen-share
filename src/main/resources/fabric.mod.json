@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "voice-chat-screen-share",
+	"version": "${version}",
+	"name": "Voice Chat Screen Share",
+	"description": "Share your screen or a single window with other players as an in-world hologram. An unofficial add-on for Simple Voice Chat, not affiliated with or endorsed by its author.",
+	"authors": [
+		"Reimz"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/voice-chat-screen-share/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"io.github.re1mz.screenshare.VoiceChatScreenShare"
+		],
+		"client": [
+			"io.github.re1mz.screenshare.client.VoiceChatScreenShareClient"
+		],
+		"voicechat": [
+			"io.github.re1mz.screenshare.ScreenSharePlugin"
+		]
+	},
+	"mixins": [
+		"voice-chat-screen-share.mixins.json",
+		{
+			"config": "voice-chat-screen-share.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*",
+		"voicechat": ">=2.6.20"
+	}
+}
