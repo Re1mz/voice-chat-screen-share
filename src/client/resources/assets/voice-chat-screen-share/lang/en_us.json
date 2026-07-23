@@ -30,6 +30,7 @@
 	"message.voice-chat-screen-share.streamer_shown": "No longer hidden",
 	"message.voice-chat-screen-share.hidden_hint": "You hid this player. Sneak and right click to show them",
 	"message.voice-chat-screen-share.placement_hint": "Press Escape to finish placing",
+	"message.voice-chat-screen-share.window_hint": "Drag to move, drag the corner to resize",
 	"screen.voice-chat-screen-share.confirm.title": "Share your screen?",
 	"screen.voice-chat-screen-share.confirm.line1": "Everyone nearby will see your whole screen.",
 	"screen.voice-chat-screen-share.confirm.line2": "Close private messages, passwords and",

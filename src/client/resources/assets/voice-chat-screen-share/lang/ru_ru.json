@@ -14,6 +14,7 @@
 	"message.voice-chat-screen-share.streamer_shown": "Больше не скрыт",
 	"message.voice-chat-screen-share.hidden_hint": "Ты скрыл этого игрока. Присядь и ПКМ, чтобы показать",
 	"message.voice-chat-screen-share.placement_hint": "Для выхода из режима размещения нажмите Escape",
+	"message.voice-chat-screen-share.window_hint": "Тяни чтобы двигать, за уголок — чтобы менять размер",
 	"screen.voice-chat-screen-share.confirm.title": "Транслировать экран?",
 	"screen.voice-chat-screen-share.confirm.line1": "Все рядом увидят весь твой экран.",
 	"screen.voice-chat-screen-share.confirm.line2": "Закрой личные сообщения, пароли и",

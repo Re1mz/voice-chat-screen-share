@@ -1,6 +1,7 @@
 package io.github.re1mz.screenshare.client;
 
 import io.github.re1mz.screenshare.client.net.ClientRelay;
+import io.github.re1mz.screenshare.client.PinnedWindowEditor;
 import io.github.re1mz.screenshare.client.PlacementController;
 import io.github.re1mz.screenshare.client.render.HeadIconRenderer;
 import net.fabricmc.fabric.api.event.client.player.ClientHotbarScrollEvents;
@@ -49,6 +50,7 @@ public class VoiceChatScreenShareClient implements ClientModInitializer {
 
 		LocalBroadcast.register();
 		RemoteBroadcasts.register();
+		PinnedWindowEditor.register();
 		io.github.re1mz.screenshare.client.audio.AudioPlayback.register();
 		ScreenShareKeys.register();
 		PreviewHud.register();
