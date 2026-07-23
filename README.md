@@ -1,6 +1,6 @@
 # Voice Chat Screen Share
 
-Share your screen with other players in Minecraft — as a screen floating in the world in front
+Share your screen with other players in Minecraft - as a screen floating in the world in front
 of you, or as a window inside the game.
 
 An **unofficial** add-on for [Simple Voice Chat](https://modrinth.com/plugin/simple-voice-chat).
@@ -12,7 +12,7 @@ Fabric, Minecraft 26.2.
 ## What it does
 
 - **Share your whole screen** to everyone nearby, or only to your voice chat group.
-- **Watch as a hologram** — a screen floating in front of the streamer that turns with their
+- **Watch as a hologram** - a screen floating in front of the streamer that turns with their
   head, or pinned to a fixed spot in the world.
 - **Watch fullscreen or in a corner window** while you keep playing.
 - **Desktop audio**, so viewers hear what you hear.
@@ -33,7 +33,7 @@ screen is unavailable, and the mod says so rather than breaking.
 
 ## For server operators
 
-Video does not travel over the Minecraft connection — pushing megabytes of picture through it
+Video does not travel over the Minecraft connection - pushing megabytes of picture through it
 would stall the server tick for everyone, including players watching nothing. It uses a separate
 port instead, the same arrangement Simple Voice Chat uses for voice.
 
@@ -73,7 +73,7 @@ All rebindable, under **Voice Chat Screen Share** in the controls screen.
 |---|---|
 | `G` | Open the menu |
 | `B` | Start or stop sharing publicly |
-| `Delete` | Panic — stop sharing immediately |
+| `Delete` | Panic - stop sharing immediately |
 
 Right click the icon beside a broadcasting player's name to watch them; click again to stop.
 Sneak and right click to hide a streamer entirely.
@@ -84,7 +84,7 @@ the inventory is open.
 
 ## Privacy
 
-Sharing a whole screen to strangers is the riskiest thing this mod does — notifications, private
+Sharing a whole screen to strangers is the riskiest thing this mod does - notifications, private
 messages and passwords all pass through the capture. So:
 
 - Nothing is ever broadcast without a deliberate action. There is no autostart.
@@ -110,7 +110,7 @@ Bandwidth, measured on a real desktop under use rather than estimated:
 | 1080p 30fps | ~7.9 Mbit/s |
 
 The screen is cut into 64 pixel tiles and only changed tiles are sent, which is what keeps these
-numbers reasonable — an idle desktop costs almost nothing. Fullscreen video still saturates, and
+numbers reasonable - an idle desktop costs almost nothing. Fullscreen video still saturates, and
 no amount of tiling fixes that.
 
 ## Building
@@ -123,5 +123,5 @@ Needs JDK 25. The jar lands in `build/libs/`.
 
 ## Licence
 
-MIT. Simple Voice Chat itself is proprietary and is **not** bundled — this mod only compiles
+MIT. Simple Voice Chat itself is proprietary and is **not** bundled - this mod only compiles
 against its published API, and players install it themselves.
