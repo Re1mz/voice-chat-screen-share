@@ -3,11 +3,15 @@
 	"id": "voice-chat-screen-share",
 	"version": "${version}",
 	"name": "Voice Chat Screen Share",
-	"description": "Share your screen or a single window with other players as an in-world hologram. An unofficial add-on for Simple Voice Chat, not affiliated with or endorsed by its author.",
+	"description": "Share your screen with other players as a hologram in the world or a window in the game, with sound. An unofficial add-on for Simple Voice Chat, not affiliated with or endorsed by its author.",
 	"authors": [
 		"Reimz"
 	],
-	"contact": {},
+	"contact": {
+		"homepage": "https://modrinth.com/mod/voice-chat-screen-share",
+		"sources": "https://github.com/Re1mz/voice-chat-screen-share",
+		"issues": "https://github.com/Re1mz/voice-chat-screen-share/issues"
+	},
 	"license": "MIT",
 	"icon": "assets/voice-chat-screen-share/icon.png",
 	"environment": "*",
