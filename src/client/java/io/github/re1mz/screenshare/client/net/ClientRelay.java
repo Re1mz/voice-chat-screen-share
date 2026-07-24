@@ -44,6 +44,10 @@ public final class ClientRelay {
 		default void onAudio(StreamPacket.Audio audio) {
 		}
 
+		/** The relay stopped our own broadcast, e.g. because we left the group it was for. */
+		default void onOwnBroadcastStopped() {
+		}
+
 		default void onFailure(String reason) {
 		}
 	}
@@ -157,6 +161,11 @@ public final class ClientRelay {
 		return client;
 	}
 
+	@Nullable
+	private static UUID localPlayer() {
+		return Minecraft.getInstance().getUser().getProfileId();
+	}
+
 	/** The address this client is playing on, which is where the relay lives by default. */
 	@Nullable
 	private static String currentServerHost() {
@@ -196,6 +205,11 @@ public final class ClientRelay {
 				case StreamPacket.BroadcastStopped p -> {
 					broadcasts.remove(p.streamer());
 					placements.remove(p.streamer());
+					// The relay stops our own broadcast when we leave the group it was for; obey
+					// it rather than keep capturing into a relay that no longer forwards.
+					if (p.streamer().equals(localPlayer())) {
+						listeners.forEach(listener -> listener.onOwnBroadcastStopped());
+					}
 					listeners.forEach(Listener::onBroadcastsChanged);
 				}
 				case StreamPacket.Placement p -> {

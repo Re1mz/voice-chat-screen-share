@@ -46,7 +46,7 @@ public class ScreenShareMenu extends PanelScreen {
 
 		addRenderableWidget(iconButton(left, top,
 				live && !group ? "broadcast_on" : "broadcast", "broadcast",
-				Broadcasts::togglePublic));
+				() -> reopenAfter(Broadcasts::togglePublic)));
 
 		addRenderableWidget(iconButton(left + (ICON_BUTTON + GAP), top,
 				live && group ? "group_on" : "group", "group",

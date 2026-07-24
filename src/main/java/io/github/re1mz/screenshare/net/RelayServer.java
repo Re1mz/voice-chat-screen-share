@@ -239,15 +239,20 @@ public class RelayServer {
 	}
 
 	private void endBroadcast(UUID player) {
-		RelaySessions.Broadcast broadcast = sessions.broadcastOf(player);
-		if (broadcast == null) {
+		if (!sessions.isBroadcasting(player)) {
 			return;
 		}
 		sessions.stopBroadcast(player);
 
-		// Everyone who was told it started has to be told it ended, not only the people who
-		// were watching. Otherwise a finished broadcast sits in their menu for good.
-		announce(new StreamPacket.BroadcastStopped(player), player, broadcast.groupOnly());
+		// Tell everyone connected, not just the viewers or the current group. A broadcast can end
+		// because its streamer left the group it was for, and by then the streamer is in no group,
+		// so any group-filtered message would reach nobody — leaving the broadcast stuck in the
+		// former members' lists and the streamer still capturing. A BroadcastStopped for an
+		// unknown streamer is a harmless no-op on the receiving client.
+		StreamPacket stopped = new StreamPacket.BroadcastStopped(player);
+		for (RelayConnection connection : connections.values()) {
+			connection.send(stopped);
+		}
 	}
 
 	/** Sends to every connected player allowed to know about {@code streamer}'s broadcast. */

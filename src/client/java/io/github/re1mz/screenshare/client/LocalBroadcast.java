@@ -133,6 +133,12 @@ public final class LocalBroadcast {
 			}
 
 			@Override
+			public void onOwnBroadcastStopped() {
+				// The server ended our broadcast (we left its group). Stop capturing to match.
+				stop();
+			}
+
+			@Override
 			public void onFailure(String reason) {
 				if (live.get()) {
 					fail(reason);
